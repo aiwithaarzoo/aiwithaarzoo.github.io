@@ -1,0 +1,23 @@
+<!doctype html><html><body>
+<script src="/node_modules/@mediapipe/selfie_segmentation/selfie_segmentation.js"></script>
+<canvas id="c" width="960" height="540"></canvas><canvas id="k" width="540" height="540"></canvas>
+<script>
+const seg = new SelfieSegmentation({ locateFile: f => `/node_modules/@mediapipe/selfie_segmentation/${f}` });
+seg.setOptions({ modelSelection: 0, selfieMode: false });
+let resolver = null;
+seg.onResults(r => {
+  const c = document.getElementById('c'), x = c.getContext('2d');
+  x.clearRect(0, 0, 960, 540);
+  x.drawImage(r.segmentationMask, CX, 0, 540, 540);
+  resolver(c.toDataURL('image/png'));
+});
+// feed a 540x540 crop centred on the walkway so the figure fills the model input
+const CX = 210;
+window.segment = async (url) => {
+  const img = new Image(); img.src = url; await img.decode();
+  const k = document.getElementById('k').getContext('2d');
+  k.drawImage(img, CX, 0, 540, 540, 0, 0, 540, 540);
+  return new Promise(res => { resolver = res; seg.send({ image: document.getElementById('k') }); });
+};
+window.ready = seg.initialize().then(() => true);
+</script></body></html>
