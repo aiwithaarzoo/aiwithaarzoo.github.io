@@ -87,7 +87,7 @@ export const HeroSection: React.FC<{ ready: boolean }> = ({ ready }) => {
           >
             {profile.logo}
           </a>
-          <nav className="hidden md:flex items-center space-x-8 lg:space-x-10 text-[11px] tracking-[0.28em] font-light uppercase text-[#AEBFB6] absolute left-1/2 -translate-x-1/2">
+          <nav className="hidden md:flex items-center ml-auto space-x-5 lg:space-x-10 text-[10px] lg:text-[11px] tracking-[0.22em] lg:tracking-[0.28em] font-light uppercase text-[#AEBFB6] lg:ml-0 lg:absolute lg:left-1/2 lg:-translate-x-1/2">
             {navItems.map((item) => (
               <a key={item.name} href={item.href} className="relative group py-1 transition-colors duration-300 hover:text-[#F4FFF9]">
                 {item.name}
@@ -105,13 +105,6 @@ export const HeroSection: React.FC<{ ready: boolean }> = ({ ready }) => {
             animate={state}
             className="max-w-sm sm:max-w-md md:max-w-lg lg:max-w-[37rem] xl:max-w-[40rem] pointer-events-auto z-20"
           >
-            <motion.div variants={fadeUpVariants} className="mb-4">
-              <span className="inline-flex items-center gap-2 text-[10px] tracking-[0.3em] uppercase text-gold/90 border border-gold/25 bg-black/40 px-3 py-1.5 backdrop-blur-sm">
-                <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse" />
-                {profile.handle} · new build every week
-              </span>
-            </motion.div>
-
             <motion.div variants={fadeUpVariants} className="relative mb-3.5 select-none">
               <h1 className="font-display text-6xl sm:text-7xl md:text-8xl lg:text-[7.2rem] xl:text-[7.8rem] tracking-tight uppercase leading-[0.83]">
                 {hero.headline.map((line, i) => (
