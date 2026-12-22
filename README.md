@@ -33,3 +33,27 @@ Everything you'd change is in `src/content.ts`: headline, tags, about text, proj
 ## Deploy
 
 `npm run build` → upload `dist/` to Vercel, Netlify or GitHub Pages.
+
+## Credits
+
+Fonts from [Google Fonts](https://fonts.google.com): Bebas Neue, Montserrat, JetBrains Mono,
+Cormorant Garamond, Herr Von Muellerhoff and Allura (SIL Open Font License).
+
+### Marvel
+
+The Avengers "A" logo in the hero background, and the name *Avengers: Doomsday*, are trademarks and
+copyrighted works of **Marvel** and **Marvel Studios** (part of The Walt Disney Company), credited
+here as their owners: © MARVEL / © Marvel Studios. All rights belong to them.
+
+This is a personal, non-commercial fan tribute, made only to show my own work. It is **not
+affiliated with, endorsed by or sponsored by Marvel, Marvel Studios or Disney**. No ownership of
+these marks or artwork is claimed. If you are a rights holder and want anything changed or removed,
+please contact me through [Instagram](https://www.instagram.com/aiwithaarzoo/) and I'll take it down
+straight away.
+
+## License
+
+The code is free to use, change and share. The photos, video and writing are mine, so please swap in
+your own. The Marvel logo, artwork and names are **not** covered by this licence; they belong to
+Marvel and Marvel Studios and must not be reused from this repo.
+
