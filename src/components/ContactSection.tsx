@@ -99,6 +99,10 @@ export const ContactSection: React.FC = () => {
           BACK TO TOP ↑
         </a>
       </footer>
+      <p className="relative max-w-3xl mx-auto mt-6 text-center text-[9.5px] leading-relaxed tracking-[0.12em] text-sand/60">
+        Avengers logo and “Avengers: Doomsday” © MARVEL / © Marvel Studios. A personal fan tribute, not
+        affiliated with or endorsed by Marvel, Marvel Studios or Disney.
+      </p>
     </section>
   );
 };
